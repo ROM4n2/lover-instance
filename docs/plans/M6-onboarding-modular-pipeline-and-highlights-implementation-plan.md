@@ -345,7 +345,6 @@
 
 **Files:**
 - Modify: `README.md` (Update CLI help with `lover demo` and Web onboarding instructions)
-- Modify: `WORKMEMORY/PROJECT_OVERVIEW.md` & `work.log`
 - Test: Full end-to-end smoke tests and release gate
 
 **Interfaces:**
@@ -361,13 +360,13 @@
 > "Execute Task 8: M6 End-to-End Smoke Verification and Release Audit.
 > Mode: HITL | Role: Release Auditor
 > Goal: Verify lover demo, Web drag-drop, full regression suite (Go + Python), and release-audit.
-> Target Files: Modify README.md, WORKMEMORY/work.log.
+> Target Files: Modify README.md.
 > Steps:
 > 1. Run lover demo --out workmem/out/demo.html and verify report.
 > 2. Run full Go test suite: cd backend-go && go test ./...
 > 3. Run full Python test suite: PYTHONPATH=nlp-service python3 -m pytest nlp-service fixtures/
 > 4. Run python3 scripts/release-audit.py.
-> 5. Update README.md and append WORKMEMORY/work.log.
+> 5. Update README.md.
 > Return: Physical receipts of all 4 verification steps."
 
 **Step Breakdown:**

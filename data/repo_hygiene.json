@@ -1,0 +1,13 @@
+{
+  "ratchet": {
+    "ABS_PATH|backend-go": 14,
+    "ABS_PATH|docs": 2,
+    "ABS_PATH|scripts": 3,
+    "BLOAT|backend-go": 1,
+    "LARGE|backend-go": 1
+  },
+  "_provenance": {
+    "measured_at_commit": "203e63e",
+    "note": "Self-measured by --emit-baseline; each CATEGORY|scope bucket may only decrease (see --ratchet-guard). Unlisted buckets allow zero findings."
+  }
+}

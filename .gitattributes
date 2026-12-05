@@ -1,0 +1,3 @@
+# Deterministic LF line endings for hooks and shell scripts
+.githooks/** text eol=lf
+*.sh text eol=lf

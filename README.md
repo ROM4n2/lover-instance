@@ -98,7 +98,7 @@ cd ..
 
 - **仓库里没有任何聊天内容、密钥、数据库或模型权重。** 真实数据只落在你的本机 `%LOCALAPPDATA%\lover-instance\`；测试全部使用 `fixtures/` 里的**合成语料**。
 - **仓库不内置、不分发任何解密或密钥提取代码**（见 [ADR-0001](docs/adr/ADR-0001-compliance-sidecar-adapter.md)）。数据由你自装的第三方工具导出为 JSON，本项目只消费该文件。
-- **仓库不含**：本机知识库联动的多 Agent 入口文件（`AGENTS.md` / `CLAUDE.md` / `.cursorrules` / `.agent-rules.md`）、内部工作记忆账簿（`WORKMEMORY/`）、以及取钥过程细节（`docs/private/`）。
+- **仓库不含**：多 Agent 入口文件（`AGENTS.md` / `CLAUDE.md` / `.cursorrules` / `.agent-rules.md`）、以及取钥过程细节（`docs/private/`）。
 - **`report.html` 是分享物**：它含对方的聊天内容（词云、情绪、曲线、必要时的叙述段）。**分享前请先征得对方同意**；情感结论是描述性统计，不是关系判断。
 - 完整声明见 [DISCLAIMER.md](DISCLAIMER.md) 与 [LICENSE](LICENSE)。
 

@@ -10,7 +10,7 @@
 - 任何解密或密钥提取的代码、方法或工具清单（见 [ADR-0001](docs/adr/ADR-0001-data-access-contract.md)）；
 - 任何聊天记录、密钥、数据库文件或模型权重（`.gitignore` 覆盖 `workmem/`、`*_messages.json`、
   `docs/private/` 等）；
-- 任何指向本机知识库、多 Agent 入口文件与内部工作记忆账簿（`WORKMEMORY/`）。
+- 任何指向本机知识库或多 Agent 入口文件。
 
 **有**：源码、测试、规格与 ADR、合成语料（`fixtures/`，**非真实聊天**）、以及模型权重的
 sha256 指纹（用于校验你从别处下载的权重是否一致）。
